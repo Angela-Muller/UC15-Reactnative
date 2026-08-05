@@ -5,7 +5,7 @@ const Img = ({ children }) => {
   return (
     <ImageBackground
       source={{
-        uri: 'https://cdn.mindminers.com/blog/uploads/2022/05/market-share-mercado.jpg',
+        uri: 'https://i.pinimg.com/736x/17/ce/c9/17cec96a384f9bddc583144028c9dde1.jpg',
       }}
       style={styles.foto}
       resizeMode="cover"

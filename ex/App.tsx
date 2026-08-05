@@ -1,18 +1,15 @@
-import { Image, StyleSheet, Text, View } from 'react-native';
-import Mercado from './components/Mercado';
+import {StyleSheet} from 'react-native';
 import Img from './components/img';
 import { SafeAreaProvider, SafeAreaView } from 'react-native-safe-area-context';
+import Perfil from './components/Perfil';
 
 export default function App() {
   return (
     <SafeAreaProvider>
     
     <SafeAreaView style={styles.container}>
-      <Image  source={{ uri: 'https://exemplo.com/foto.png' }}/>
       <Img>
-       <Mercado imagem='https://static.vecteezy.com/system/resources/previews/012/909/727/non_2x/single-of-banana-png.png' nome='Banana' preco={19.9} quantidade={25}/>
-       <Mercado imagem='https://www.pngarts.com/files/3/Meat-PNG-Transparent-Image.png' nome='Carne' preco={50} quantidade={50}/>
-       <Mercado imagem='https://lirp.cdn-website.com/b7ef8ca5/dms3rep/multi/opt/capsula_esp_cesio137-06-e5954fbd-640w.png' nome='Césio 137' preco={999.9} quantidade={15}/>
+        <Perfil imagem='https://static.wikia.nocookie.net/muc/images/0/0c/Jimmy_Hopkins.jpg/revision/latest/scale-to-width-down/255?cb=20170728184857' nome='James Hopkins' bio='Estudante da Bullworth Academy'/>
       </Img>
     </SafeAreaView>
     </SafeAreaProvider>
