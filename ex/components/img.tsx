@@ -14,7 +14,7 @@ const Img = ({ children }) => {
     </ImageBackground>
   );
 };
-
+// opa pessoal
 export default Img;
 
 const styles = StyleSheet.create({
