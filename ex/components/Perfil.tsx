@@ -13,10 +13,6 @@ const Perfil = ({imagem, nome, bio}: PerfilCardProps) => {
       <Image style={styles.imagens}  source={{ uri: imagem }}/>
       <Text style={styles.text}>{nome}</Text>
       <Text style={styles.bio}>{bio}</Text>
-
-      <TouchableOpacity style={styles.btn}>
-        <Text style={styles.btnText}>Seguir</Text>
-      </TouchableOpacity>
     </View>
   )
 }
