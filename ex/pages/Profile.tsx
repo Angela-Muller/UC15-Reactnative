@@ -1,4 +1,4 @@
-import {Image, StyleSheet, View } from 'react-native'
+import {Image, StyleSheet, Text, View } from 'react-native'
 import React from 'react'
 
 const Profile = () => {
@@ -9,6 +9,8 @@ const Profile = () => {
       style={styles.foto}
       resizeMode="cover"
     />
+    <Text style={styles.text}>Macaco dedo do meio</Text>
+    <Text style={styles.text2}> Amo mostrar o dedo do meio e assistir filmes</Text>
     </View>
   )
 }
@@ -22,5 +24,13 @@ const styles = StyleSheet.create({
     borderRadius: 40,
     margin: 20,
     marginLeft: 80
+  },
+  text:{
+    fontSize: 40,
+    textAlign: 'center'
+  },
+  text2:{
+    fontSize:20,
+    textAlign:`center`
   }
 })

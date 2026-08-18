@@ -1,11 +1,11 @@
 import React from 'react';
 import { NavigationContainer } from '@react-navigation/native';
-// import { createNativeStackNavigator } from '@react-navigation/native-stack';
-import { Image, StyleSheet,} from 'react-native';
+import { StyleSheet,} from 'react-native';
 import Home from './pages/Home';
 import Profile from './pages/Profile';
 import { createBottomTabNavigator } from '@react-navigation/bottom-tabs';
 import { Ionicons } from '@expo/vector-icons'
+import Favorito from './pages/Favorito';
 
 const Tab = createBottomTabNavigator()
 
@@ -19,6 +19,15 @@ export default function App() {
           options={{
             tabBarIcon: ({ color, size}) => (
               <Ionicons name="home-outline" size={size} color={color} />
+            ),
+          }}
+        />
+        <Tab.Screen
+          name='Favorito'
+          component={Favorito}
+          options={{
+            tabBarIcon: ({ color, size}) => (
+              <Ionicons name="heart-outline" size={size} color={color} />
             ),
           }}
         />
