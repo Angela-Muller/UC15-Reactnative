@@ -10,7 +10,7 @@ const pokedex = ({ navigation }: any) => {
       <SafeAreaView style={styles.container}>
         <Img>
           <Buscar/>
-          <TouchableOpacity onPress={() => navigation.navigate('Pokedex')} style={styles.botao}>
+          <TouchableOpacity onPress={() => navigation.navigate('Home')} style={styles.botao}>
                       <Text style={styles.text}>Ir para pokedex</Text>
           </TouchableOpacity>
         </Img>
