@@ -1,11 +1,13 @@
 import React from 'react';
 import {StyleSheet, View} from 'react-native';
 import EscolherFoto from './components/EscolherFoto';
+import CampoNome from './components/CampoNome';
 
 
 export default function App() {
   return (
-      <View>
+      <View style={styles.container}>
+        <CampoNome/>
         <EscolherFoto/>
       </View>
   )
