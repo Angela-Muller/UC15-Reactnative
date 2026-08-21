@@ -62,7 +62,7 @@ const EscolherFoto = () => {
         />
     }
 
-      {/* {fotos.map((uri) => (
+      {/* {fotos.map((uri) =>(
         <Image key={uri} style={styles.preview} source={{uri}} />
       ))} */}
     </View>
