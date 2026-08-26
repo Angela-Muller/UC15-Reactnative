@@ -1,15 +1,13 @@
 import React from 'react';
 import {ImageBackground, StyleSheet, View} from 'react-native';
-import CampoNome from './components/CampoNome';
-import FotoPerfil from './components/FotoPerfil';
+import MeuModal from './components/MeuModal';
 
 
 export default function App() {
   return (
       <View style={styles.container}>
-        <ImageBackground  source={{uri: 'https://pbs.twimg.com/media/HA2cPt5aAAUReXI.jpg'}} style={styles.container}>
-        <CampoNome/>
-        <FotoPerfil/>
+        <ImageBackground  source={{uri: 'https://i.ytimg.com/vi/XOMhRE5JDtY/maxresdefault.jpg'}} style={styles.container}>
+          <MeuModal/>
         </ImageBackground>
         
       </View>
